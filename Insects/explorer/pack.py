@@ -6,7 +6,7 @@ sys.path.insert(0,str(root))
 if "bpy" in sys.modules:
     import project
 import numpy as np
-out=Path(os.getenv('EARTH_WORLD_DIR',str(root.parent/'earth-film/dist/world')))
+out=Path(os.getenv('INSECTS_WORLD_DIR',os.getenv('EARTH_WORLD_DIR',str(root/'micro/web/dist/world'))))
 out.mkdir(parents=True,exist_ok=True)
 master=root/'blender/Jurassic_Earth_Master.blend'
 if not master.is_file():master=root/'scenes/Jurassic_Earth_Master.blend'

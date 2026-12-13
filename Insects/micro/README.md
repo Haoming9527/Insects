@@ -1,10 +1,10 @@
-# Beneath the Fronds
+# Insects
 
 A beetle negotiates wet bark, a lacewing opens four patterned wings and a dragonfly leaves its perch. The set is a small pool on an imagined Late Jurassic island near present-day southern Germany. [Evidence and interpretation](EVIDENCE.md) explains the change of locality.
 
 ## In Blender
 
-Open [Beneath_the_Fronds.blend](../scenes/Beneath_the_Fronds.blend) after running `git lfs pull`. The file contains the animation, the cameras, three packed wing textures and the daylight preview materials. One scene unit represents 1 mm. The objects form parented articulated chains. The Dope Sheet contains ordinary animation curves, so the file opens with script execution disabled. Use Numpad 0 for the camera and Home in the Timeline to see all 2,880 frames.
+Open [Insects.blend](../scenes/Insects.blend) after running `git lfs pull`. The file contains the animation, the cameras, three packed wing textures and the daylight preview materials. One scene unit represents 1 mm. The objects form parented articulated chains. The Dope Sheet contains ordinary animation curves, so the file opens with script execution disabled. Use Numpad 0 for the camera and Home in the Timeline to see all 2,880 frames.
 
 | Frame | Detail |
 | --- | --- |
@@ -23,7 +23,7 @@ Open [Beneath_the_Fronds.blend](../scenes/Beneath_the_Fronds.blend) after runnin
 The exported set and its materials are included. Use a WebGL 2 browser with hardware acceleration.
 
 ```sh
-cd jurassic-earth/micro/web
+cd Insects/micro/web
 npm ci
 npm run build
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
@@ -37,7 +37,7 @@ Each of the twelve legs has a femur, a tibia and a tarsus, with its claw geometr
 
 ## Rebuild the animation
 
-Run from `jurassic-earth`. Blender 4.0.2 with Python 3.12 was used on Linux. The interpreter running Blender needs NumPy and SciPy. The original setup loads them from `.deps`. A Blender distribution with a different Python ABI needs matching packages in its own interpreter.
+Run from the `Insects` production directory inside the repository. Blender 4.0.2 with Python 3.12 was used on Linux. The interpreter running Blender needs NumPy and SciPy. The original setup loads them from `.deps`. A Blender distribution with a different Python ABI needs matching packages in its own interpreter.
 
 ```sh
 python3 -m pip install --target .deps numpy scipy opencv-python-headless moderngl glcontext
@@ -54,4 +54,4 @@ The generator writes a new master under `blender/Insects` and overwrites the der
 
 The feature uses a separate OpenGL 4.1 renderer with a headless EGL context. The film and the web viewer share the materials in `web/shaders`. Blender's native preview differs in lighting, motion of airborne spores, water, wing transmission, rain and depth of field. Film regeneration uses the authoring code and its exported animation. Changes made only in the Blender UI stay in the file.
 
-To print the 12 silent 4K reels, use `python3 micro/film.py --shoot`. The default is FFmpeg with NVIDIA H.264 hardware encoding. For libx264 set `SOFTWARE_ENCODER=1`. Existing complete reels are reused. Move `renders/Insects4K` aside for a new edit. The public repository contains the 3D work and an ambient sound loop. The stereo mix, composer source, technical film and hosting configuration are separate.
+To print the 12 silent 4K reels, use `python3 micro/film.py --shoot`. The default is FFmpeg with NVIDIA H.264 hardware encoding. For libx264 set `SOFTWARE_ENCODER=1`. Existing complete reels are reused. Move `renders/Insects4K` aside for a new edit. The public repository contains the 3D work, the Insects title artwork and an ambient sound loop. The stereo mix, composer source, technical film and hosting configuration are separate.

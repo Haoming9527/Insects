@@ -7,7 +7,7 @@ from scipy.spatial.transform import Rotation
 from concurrent.futures import ThreadPoolExecutor
 here=Path(__file__).resolve().parent
 root=here.parent;assets=here/'web/dist/world';sys.path.insert(0,str(root))
-from cinematography.finish import finish
+from titles import finish
 os.chdir(root)
 cv.setNumThreads(1)
 def unpack(filename):
@@ -192,7 +192,7 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         n=0
         for i in indices:
-            path=folder/('Earth_%04d.png'%i)
+            path=folder/('Insects_%04d.png'%i)
             if not args.replace and path.exists():continue
             if (folder/'STOP').exists():break
             t=time.monotonic()

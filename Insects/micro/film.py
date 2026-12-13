@@ -2,7 +2,7 @@
 The optical shutter samples the native moving 3D set, never rendered stills."""
 from projector import *
 import subprocess,hashlib
-from cinematography.finish import text_overlay
+from titles import text_overlay
 folder=root/'renders/Insects4K'
 folder.mkdir(exist_ok=True,parents=True)
 out=root/'output/Insects'
@@ -18,11 +18,11 @@ def deliver():
     chapter=folder/'chapters.txt'
     labels=[(0,'The first light'),(18,'Six feet on bark'),(30.5,'Four wings'),(49,'Above the pool'),(77.6,'Rain'),(87.7,'The evening flight'),(103,'Nightfall'),(120,'')]
     chapter.write_text(';FFMETADATA1\n'+''.join('[CHAPTER]\nTIMEBASE=1/24\nSTART=%d\nEND=%d\ntitle=%s\n'%(round(a*24),round(b*24),name) for (a,name),(b,_) in zip(labels,labels[1:])))
-    path=out/'Earth_150_Million_Years_Ago.mp4'
+    path=out/'Insects.mp4'
     tmp=out/'print.mp4'
-    run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',playlist,'-i',out/'audio/Earth_Stereo.wav','-i',chapter,
+    run('ffmpeg','-v','error','-y','-f','concat','-safe',0,'-i',playlist,'-i',out/'audio/Insects_Stereo.wav','-i',chapter,
             '-map','0:v','-map','1:a','-map_chapters',2,'-c:v','copy','-c:a','aac','-b:a','320k','-ar',48000,
-            '-metadata','title=EARTH | 150 Million Years Ago • Beneath the Fronds',
+            '-metadata','title=Insects',
             '-metadata','comment=Original Blender geometry and performance. Native 4K macro photography with the companion OpenGL renderer.',
             '-movflags','+faststart',tmp)
     verify(tmp,2880)

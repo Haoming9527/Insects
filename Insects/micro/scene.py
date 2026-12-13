@@ -4,7 +4,7 @@ import sys,os,json,math,bpy
 from pathlib import Path
 here=Path(__file__).resolve().parent
 sys.path.insert(0,str(here.parent))
-os.environ['EARTH_WORLD_DIR']=str(here/'web/dist/world')
+os.environ['INSECTS_WORLD_DIR']=str(here/'web/dist/world')
 from project import ROOT, group
 from geometry import *
 from shading import plain,rgb
@@ -67,14 +67,14 @@ def scatter(o,spots):
 def initialize():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s=bpy.context.scene
-    s.name='EARTH   •   Beneath the fronds'
+    s.name='Insects'
     s.unit_settings.system='METRIC';s.unit_settings.scale_length=.001
     s.render.engine='CYCLES';s.render.resolution_x=1920;s.render.resolution_y=1080
     s.render.resolution_percentage=100
     s.render.fps=24;s.frame_start=1;s.frame_end=2880
     s.cycles.samples=32;s.cycles.use_denoising=True
     s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'
-    s.render.filepath='//film/Fronds_'
+    s.render.filepath='//film/Insects_'
     s.world=bpy.data.worlds.new('Filtered sky')
     s.world.use_nodes=True
     bg=next(n for n in s.world.node_tree.nodes if n.type=='BACKGROUND')
@@ -156,4 +156,8 @@ def save(s):
             sp.overlay.show_overlays=False
             sp.shading.color_type='MATERIAL';sp.shading.show_cavity=True
     bpy.context.preferences.filepaths.save_version=0
-    bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'blender/Insects/Jurassic_Earth_Master.blend'),compress=True)
+    dst=ROOT/'blender/Insects/Insects.blend'
+    for image in bpy.data.images:
+        for packed in image.packed_files:
+            packed.filepath='//'+os.path.relpath(image.filepath,dst.parent)
+    bpy.ops.wm.save_as_mainfile(filepath=str(dst),compress=True)
