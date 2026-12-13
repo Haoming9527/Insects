@@ -1,0 +1,11 @@
+{
+  "name":"earth-150-million-years-ago",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "build":"esbuild src/explore.js --bundle --loader:.glsl=text --loader:.vert=text --loader:.frag=text --format=esm --target=es2021 --minify --legal-comments=eof --outfile=dist/explore.js"
+  },
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.27.0"}
+}
