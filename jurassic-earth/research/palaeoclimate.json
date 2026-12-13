@@ -1,0 +1,95 @@
+{
+  "purpose": "Research constraints and analogues for a fictional day. These are not measured properties of the finished scene.",
+  "place": {
+    "modern_region": "Dinosaur National Monument, northeastern Utah, USA",
+    "stratigraphic_reference": "Quarry Sandstone, Brushy Basin Member, Morrison Formation",
+    "interval": "Late Jurassic",
+    "nominal_age_ma": 150,
+    "ash_sample": {
+      "id": "DINO-CQ",
+      "method": "CA-ID-TIMS U-Pb on zircon",
+      "age_ma": 150.55,
+      "fully_propagated_uncertainty_ma": 0.50,
+      "confidence_percent": 95,
+      "dated_event": "Deposition of volcanic ash beneath a sandstone adjacent to the quarry sandstone",
+      "reference": "trujillo_2026"
+    }
+  },
+  "evidence_levels": {
+    "1": "Direct fossil evidence",
+    "2": "Strong comparative anatomical inference",
+    "3": "Plausible ecological reconstruction",
+    "4": "Speculative artistic interpretation"
+  },
+  "geological_observations": {
+    "typical_channel_sand_diameter_mm": [0.5, 1.0],
+    "reported_median_grain_diameter_mm": 1.0,
+    "structures": ["trough cross-stratification", "stacked channel sandstones", "fine deposits in sheltered pockets"],
+    "reference": "carpenter_taylor_2025"
+  },
+  "channel_inference": {
+    "evidence_level": 3,
+    "reach": "Shallow braided channels between more sinuous reaches",
+    "net_local_flow": "southeast in the study's map coordinates",
+    "estimated_depth_m_approx": 1.0,
+    "estimated_slope_m_per_m": [0.0001, 0.001],
+    "caution": "These estimates constrain a representative active channel. Local depths and flow directions vary around bars.",
+    "reference": "carpenter_taylor_2025"
+  },
+  "climate_inference": {
+    "evidence_level": 3,
+    "regional": "Warm and seasonal, with episodes of water stress. Moisture varied across the basin and over time.",
+    "water_sources": ["upstream runoff", "groundwater", "local precipitation"],
+    "atmospheric_hypothesis": "Pacific moisture depletion over western uplands with occasional storms reaching the interior.",
+    "local_consequence": "Wet refuges and shallow ponds can coexist with dry bars, abandoned channels and exposed mud.",
+    "references": ["demko_2004", "parrish_2004", "turner_peterson_2004", "carpenter_taylor_2025", "nps_geology"]
+  },
+  "local_flora": {
+    "evidence_level": 1,
+    "scope": "Quarry area including nearby beds and Camp Draw palynomorphs",
+    "pollen_and_spores": ["Callialasporites trilobatus", "Microcachrydites antarcticus", "Todisporites minor"],
+    "additional_groups": ["Charophyta", "Equisetum", "Bennettitales", "Czekanowskia"],
+    "reference": "carpenter_taylor_2025"
+  },
+  "regional_tree_size_analogue": {
+    "site": "Rainbow Draw, northeastern Utah, older Salt Wash Member",
+    "wood": "Agathoxylon hoodii",
+    "level_1_max_preserved_trunk_diameter_m": {
+      "FHPR 13360": 1.270,
+      "FHPR 11749": 0.712,
+      "FHPR 11361": 0.914,
+      "FHPR 11753": 1.016,
+      "FHPR 13362": 1.054
+    },
+    "level_2_height_model": {
+      "analogue": "living Araucaria",
+      "equation": "H_m = 58.03 * (diameter_m ** 0.72)",
+      "source_location": "Xie et al. 2024, equation 4 and table 3",
+      "limits": "Modern height-diameter relation applied to fossil logs. A living tree uses breast-height diameter. Preserved maxima are proxies. No quarry canopy mean can be recovered from this sample."
+    },
+    "references": ["sprinkel_2019", "xie_2024"]
+  },
+  "habitat_inference": {
+    "evidence_level": 3,
+    "active_bars": "Mostly bare sand, coarse lag and debris",
+    "disturbed_overbank": "Patchy ferns and low regrowth",
+    "stable_floodplain": "Mixed conifers, fern understory and natural clearings",
+    "wet_hollows": "Horsetail fringes and freshwater algae in quieter water",
+    "reference": "carpenter_taylor_2025"
+  },
+  "day_in_the_film": {
+    "evidence_level": 4,
+    "weather": ["dawn mist", "morning sun", "afternoon storm", "clearing sky", "night"],
+    "unconstrained": ["hourly temperature", "rainfall intensity", "cloud cover", "atmospheric composition", "wind speed", "species-specific calls"]
+  },
+  "sources": {
+    "trujillo_2026": "https://www.researchgate.net/publication/400034743_New_CA-ID-TIMS_U-Pb_zircon_dates_for_the_Morrison_Formation_Upper_Jurassic_Western_Interior_USA",
+    "carpenter_taylor_2025": "https://giw.utahgeology.org/index.php/GIW/article/view/152",
+    "demko_2004": "https://www.sciencedirect.com/science/article/pii/S0037073804000065",
+    "parrish_2004": "https://pubs.usgs.gov/publication/70027238",
+    "turner_peterson_2004": "https://pubs.usgs.gov/publication/70027121",
+    "nps_geology": "https://www.nps.gov/dino/learn/nature/morrison-formation.htm",
+    "sprinkel_2019": "https://www.giw.utahgeology.org/index.php/GIW/article/download/40/60#page=3",
+    "xie_2024": "https://onlinelibrary.wiley.com/doi/10.1111/pala.12693"
+  }
+}

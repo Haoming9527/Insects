@@ -1,0 +1,158 @@
+[
+  {
+    "group": "behaviour",
+    "path": "caches/Ochre_behaviour.npz",
+    "bytes": 124721,
+    "sha256": "ac28f2e3c9b31743fc5dd6168938246210441bcd089b2aa90c05e89489a7da39"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Diplodocus_cbcad0d73a.npz",
+    "bytes": 23444194,
+    "sha256": "7e4d3e86b0889d326ad726f6c6fcfe355937517089895529f3ba831fa21892f8"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Flint_behaviour.npz",
+    "bytes": 126271,
+    "sha256": "a9893e4ae11a629241ee8b140399c15043df1489ae87a0381a9ebdcc1d948b66"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Diplodocus_95c05aa42a.npz",
+    "bytes": 10110394,
+    "sha256": "a793bfe38db08ce39a6d8c31fc52c055af8950f6d485c2d2df57c238e69614be"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Silt_behaviour.npz",
+    "bytes": 129580,
+    "sha256": "fbf600eaa464cb8b22a3a381063869b46be94a82f891fca84c3ce04623354a97"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Diplodocus_634898f9e2.npz",
+    "bytes": 5157034,
+    "sha256": "b9086fbc255e2b218aa77d5674e20cf02755c7f7aea97e17039aa0aeb6d05ff8"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Shale_behaviour.npz",
+    "bytes": 128378,
+    "sha256": "0e2c7a3b07f74ed90ab638431d038e634c27d56bad444543a2b07a549b230561"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Diplodocus_8dbc4b147e.npz",
+    "bytes": 6732274,
+    "sha256": "8d8cd683573a93b864812161d96932a188bf2bebf1cdf89cd0d162dbdedcc127"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Cinder_behaviour.npz",
+    "bytes": 112677,
+    "sha256": "c5663e6f94e7d6e5809ed7d99a7c157f8a33a9ad4f3293ddcc7d2da1c1969d43"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Stegosaurus_ff8be157c3.npz",
+    "bytes": 10268194,
+    "sha256": "99c4acda76091f63789d70f850d4145e9b7901fe8d69707893e9f3dbdeb7f5dd"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Ember_behaviour.npz",
+    "bytes": 109532,
+    "sha256": "bcce14fc58f0a03e1e5a19b412c63bd1f23f2ccaff39fe9bc2e8ad72486accb1"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Allosaurus_1e3ab91a95.npz",
+    "bytes": 15559714,
+    "sha256": "3c207018c9464e937a4db324f7734c0d78d7194c55302992968d2e79d571dc15"
+  },
+  {
+    "group": "behaviour",
+    "path": "caches/Delta_behaviour.npz",
+    "bytes": 108274,
+    "sha256": "7d4f50eba7abd6b3d6749ede2939eed9e91c1462e74b11d82abc2ba41a779b4b"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/form_Camarasaurus_c578e22be6.npz",
+    "bytes": 5105794,
+    "sha256": "ff9b950d4a5ec1eb081c8124c7cbead749d960aece61bc73992f349fa7e999b2"
+  },
+  {
+    "group": "terrain",
+    "path": "caches/catchment_2831.npz",
+    "bytes": 2237771,
+    "sha256": "bffc20af34ea5febbfa3b07ca951f704732d6b177a1ed02c10452d02487dfea9"
+  },
+  {
+    "group": "geometry",
+    "path": "caches/caudal_fossil.npz",
+    "bytes": 6213622,
+    "sha256": "aa876fa22f73786b9f84215bcaf12dd0e34c54bd3178476896f1bd7139f497d0"
+  },
+  {
+    "group": "animation",
+    "path": "caches/motion.json",
+    "bytes": 1307714,
+    "sha256": "414b9882c1ae3191a7cf3dff57fcca7e0844ae973817866527ba5f88d5ff69f9"
+  },
+  {
+    "group": "animation",
+    "path": "caches/contacts.json",
+    "bytes": 106236,
+    "sha256": "59a940dd7290d8b7a8ca022a8cb9743840fa421ef356590faa45acf3815048a1"
+  },
+  {
+    "group": "photography",
+    "path": "caches/camera.json",
+    "bytes": 431866,
+    "sha256": "80f9a619e94d034ce3ed99333f4171abf0bb156c11ecc4c5a27862e1256b4f33"
+  },
+  {
+    "group": "photography",
+    "path": "caches/edit_map.json",
+    "bytes": 2299,
+    "sha256": "544062c586c2e45949df05765701e20da0b67326a4eba0bdee80d73f8dbe0592"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/earth.svg",
+    "bytes": 1989,
+    "sha256": "419114504138d253659f52aa52de99ebc3e4ae2f09606cffb69c307491c5e289"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/lettering_1280.npz",
+    "bytes": 19460,
+    "sha256": "1465afa3a0aa8936cedcbc9148a5d40494a2e8d3433c33c71b3d17b210e0d708"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/lettering_1920.npz",
+    "bytes": 31458,
+    "sha256": "83763e353101ac3c16bef3de85626ce3d6e93a00f6691b800a91f5ffb04d2e18"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/lettering_3840.npz",
+    "bytes": 78792,
+    "sha256": "69f335269b9dcdc2aeda5df389d17332378d19c2036b044a58a26b00b6071916"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/lettering_480.npz",
+    "bytes": 6251,
+    "sha256": "59610e70bf3a4d1c40aa0d9a26ecd70e1c42e853fb0cb517449c68b1a26deba0"
+  },
+  {
+    "group": "titles",
+    "path": "caches/titles/lettering_960.npz",
+    "bytes": 13684,
+    "sha256": "a385c17cce0f5dc52bf151d064447fb75ac8a8dc47be30968d6e7c30f221392a"
+  }
+]

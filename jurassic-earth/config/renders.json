@@ -1,0 +1,93 @@
+{
+  "animatic": {
+    "width": 480,
+    "samples": 4,
+    "min": 0,
+    "threshold": 0,
+    "motion_blur": false,
+    "type": "PNG",
+    "depth": 8
+  },
+  "benchmark": {
+    "width": 3840,
+    "samples": 24,
+    "min": 8,
+    "threshold": 0.038,
+    "motion_blur": true,
+    "type": "OPEN_EXR",
+    "depth": 16
+  },
+  "final": {
+    "width": 3840,
+    "samples": 24,
+    "min": 8,
+    "threshold": 0.038,
+    "motion_blur": true,
+    "type": "OPEN_EXR",
+    "depth": 16,
+    "shots": {
+      "Tremor": {
+        "samples": 28,
+        "min": 10,
+        "threshold": 0.032
+      },
+      "Stripping foliage": {
+        "samples": 28,
+        "min": 10,
+        "threshold": 0.033
+      },
+      "Below the ford": {
+        "samples": 22,
+        "min": 8,
+        "threshold": 0.04
+      },
+      "A change in the wind": {
+        "samples": 18,
+        "min": 8,
+        "threshold": 0.041
+      },
+      "Behind the fronds": {
+        "samples": 28,
+        "min": 10,
+        "threshold": 0.033
+      },
+      "Under the canopy": {
+        "samples": 28,
+        "min": 10,
+        "threshold": 0.033
+      },
+      "The crossing": {
+        "samples": 28,
+        "min": 9,
+        "threshold": 0.034
+      }
+    }
+  },
+  "passes": {
+    "width": 3840,
+    "samples": 24,
+    "min": 8,
+    "threshold": 0.038,
+    "motion_blur": false,
+    "type": "OPEN_EXR_MULTILAYER",
+    "depth": 16
+  },
+  "breakdown": {
+    "width": 1920,
+    "samples": 32,
+    "min": 8,
+    "threshold": 0.032,
+    "motion_blur": false,
+    "type": "PNG",
+    "depth": 8
+  },
+  "cover": {
+    "width": 3840,
+    "samples": 128,
+    "min": 20,
+    "threshold": 0.018,
+    "motion_blur": true,
+    "type": "OPEN_EXR",
+    "depth": 16
+  }
+}

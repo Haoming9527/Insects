@@ -1,0 +1,74 @@
+[
+  {
+    "frame": 1,
+    "shot": "From fossil measurements",
+    "camera": "From fossil measurements",
+    "last": 60
+  },
+  {
+    "frame": 61,
+    "shot": "A Diplodocus skeleton",
+    "camera": "A Diplodocus skeleton",
+    "last": 120
+  },
+  {
+    "frame": 121,
+    "shot": "Beneath the skin",
+    "camera": "Beneath the skin",
+    "last": 180
+  },
+  {
+    "frame": 181,
+    "shot": "The movement rig",
+    "camera": "The movement rig",
+    "last": 240
+  },
+  {
+    "frame": 241,
+    "shot": "Planting each foot",
+    "camera": "Planting each foot",
+    "last": 300
+  },
+  {
+    "frame": 301,
+    "shot": "Building the hide",
+    "camera": "Building the hide",
+    "last": 360
+  },
+  {
+    "frame": 361,
+    "shot": "Shaping a river valley",
+    "camera": "Shaping a river valley",
+    "last": 420
+  },
+  {
+    "frame": 421,
+    "shot": "Following seven animals",
+    "camera": "Following seven animals",
+    "last": 480
+  },
+  {
+    "frame": 481,
+    "shot": "A step in wet soil",
+    "camera": "A step in wet soil",
+    "last": 540
+  },
+  {
+    "frame": 541,
+    "shot": "The moving mesh",
+    "camera": "The moving mesh",
+    "last": 600
+  },
+  {
+    "frame": 601,
+    "shot": "The raw render",
+    "camera": "The raw render",
+    "last": 660
+  },
+  {
+    "frame": 661,
+    "shot": "The final image",
+    "camera": "The final image",
+    "last": 720
+  }
+]

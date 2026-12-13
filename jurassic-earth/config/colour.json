@@ -1,0 +1,152 @@
+{
+  "display": "sRGB",
+  "view": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "trims": {
+    "Sandstone": [
+      0.092,
+      1,
+      1,
+      1
+    ],
+    "The channel returns": [
+      0.092,
+      1,
+      1,
+      1
+    ],
+    "First light": [
+      0,
+      1.018,
+      1,
+      0.966
+    ],
+    "Tremor": [
+      0.127,
+      1.023,
+      0.991,
+      1
+    ],
+    "At the feet of giants": [
+      0.065,
+      1.025,
+      1,
+      0.968
+    ],
+    "Stripping foliage": [
+      0.118,
+      1.014,
+      1,
+      0.974
+    ],
+    "Below the ford": [
+      0.454,
+      0.946,
+      1.032,
+      1.195
+    ],
+    "On the plates": [
+      0.316,
+      1,
+      1,
+      1
+    ],
+    "Browsing low": [
+      0.12,
+      1.011,
+      1,
+      0.964
+    ],
+    "Refuge": [
+      0.207,
+      1.01,
+      1,
+      0.978
+    ],
+    "The watcher": [
+      0.086,
+      1,
+      1,
+      1
+    ],
+    "Behind the fronds": [0.086, 1, 1, 1],
+    "A change in the wind": [
+      0.101,
+      0.978,
+      1,
+      1.02
+    ],
+    "First drops": [
+      0.218,
+      0.985,
+      1,
+      1.016
+    ],
+    "Downpour": [
+      0.182,
+      0.962,
+      1,
+      1.052
+    ],
+    "Under the canopy": [
+      0.173,
+      0.962,
+      1,
+      1.036
+    ],
+    "After rain": [
+      0.134,
+      1.018,
+      1,
+      0.972
+    ],
+    "The crossing": [
+      0.145,
+      1,
+      1.019,
+      1.06
+    ],
+    "Reed margin": [
+      0.35,
+      1,
+      1,
+      1
+    ],
+    "Nocturne": [
+      0.375,
+      1,
+      1,
+      1
+    ],
+    "Burial": [
+      0.092,
+      1,
+      1,
+      1
+    ],
+    "Once, this was their world.": [
+      0.092,
+      1,
+      1,
+      1
+    ],
+    "A · The Giants": [
+      0.07,
+      1.125,
+      1,
+      0.774
+    ],
+    "B · The Watcher": [
+      0.265,
+      0.962,
+      1,
+      1.046
+    ],
+    "C · A Lost World": [
+      0.199,
+      1.021,
+      1,
+      0.974
+    ]
+  }
+}

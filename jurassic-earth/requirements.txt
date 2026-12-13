@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.13.1
+scikit-image==0.24.0
+soundfile==0.13.1
+opencv-python-headless==4.11.0.86
+Pillow==13.0.0
+pycairo==1.25.1

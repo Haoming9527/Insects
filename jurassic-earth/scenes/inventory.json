@@ -1,0 +1,496 @@
+{
+  "filename": "Jurassic_Earth_Master.blend",
+  "sha256": "25b654cbe2eead7c7ea44f3ccac15e2111b3eeb6ac8c29942adaa3fa038c79c9",
+  "blender_inspection": "4.0.2",
+  "saved_frame": 829,
+  "saved_camera": "At the feet of giants",
+  "channels": [
+    "01   READ ME",
+    "02   EDIT AND COVERS",
+    "03   FIELD CONTROLS"
+  ],
+  "scene": "EARTH  |  Morrison basin",
+  "metres_per_unit": 1.0,
+  "landscape_bounds_xy": [
+    [
+      -2000.0,
+      2000.0
+    ],
+    [
+      -2000.0,
+      2000.0
+    ]
+  ],
+  "terrain_quads": 1674816,
+  "fauna": {
+    "Beetle analogue": 4,
+    "Ray-finned fish": 12,
+    "Multituberculate analogue": 1,
+    "Pterodactyloid analogue": 7,
+    "Frog analogue": 1,
+    "Diplodocus": 4,
+    "Stegosaurus": 1,
+    "Allosaurus": 1,
+    "Camarasaurus": 1
+  },
+  "individuals": 32,
+  "dinosaur_rigs": {
+    "Ochre": {
+      "genus": "Diplodocus",
+      "bones": 116,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          35
+        ],
+        [
+          "02   Neck and head",
+          21
+        ],
+        [
+          "04   Forelimbs",
+          20
+        ],
+        [
+          "05   Hindlimbs",
+          20
+        ]
+      ]
+    },
+    "Flint": {
+      "genus": "Diplodocus",
+      "bones": 116,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          35
+        ],
+        [
+          "02   Neck and head",
+          21
+        ],
+        [
+          "04   Forelimbs",
+          20
+        ],
+        [
+          "05   Hindlimbs",
+          20
+        ]
+      ]
+    },
+    "Silt": {
+      "genus": "Diplodocus",
+      "bones": 116,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          35
+        ],
+        [
+          "02   Neck and head",
+          21
+        ],
+        [
+          "04   Forelimbs",
+          20
+        ],
+        [
+          "05   Hindlimbs",
+          20
+        ]
+      ]
+    },
+    "Shale": {
+      "genus": "Diplodocus",
+      "bones": 116,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          35
+        ],
+        [
+          "02   Neck and head",
+          21
+        ],
+        [
+          "04   Forelimbs",
+          20
+        ],
+        [
+          "05   Hindlimbs",
+          20
+        ]
+      ]
+    },
+    "Cinder": {
+      "genus": "Stegosaurus",
+      "bones": 90,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          23
+        ],
+        [
+          "02   Neck and head",
+          15
+        ],
+        [
+          "04   Forelimbs",
+          16
+        ],
+        [
+          "05   Hindlimbs",
+          16
+        ]
+      ]
+    },
+    "Ember": {
+      "genus": "Allosaurus",
+      "bones": 85,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          21
+        ],
+        [
+          "02   Neck and head",
+          16
+        ],
+        [
+          "04   Forelimbs",
+          12
+        ],
+        [
+          "05   Hindlimbs",
+          16
+        ]
+      ]
+    },
+    "Delta": {
+      "genus": "Camarasaurus",
+      "bones": 102,
+      "groups": [
+        [
+          "01   Spine",
+          20
+        ],
+        [
+          "03   Caudals",
+          24
+        ],
+        [
+          "02   Neck and head",
+          18
+        ],
+        [
+          "04   Forelimbs",
+          20
+        ],
+        [
+          "05   Hindlimbs",
+          20
+        ]
+      ]
+    }
+  },
+  "articulated_bones": 741,
+  "planted_instances": 37555,
+  "stands": {
+    "Canopy • near bank": 59,
+    "Canopy • gallery forest": 1002,
+    "Canopy • distance": 19277,
+    "Understorey • tree fern0": 22,
+    "Understorey • cycad1": 329,
+    "Understorey • fern2": 6503,
+    "Understorey • fern3": 6106,
+    "Understorey • rush4": 28,
+    "Shoreline • pinnae": 1979,
+    "Riffles • horsetail and fern clumps": 2250
+  },
+  "explicit_plant_counts": {
+    "Macro fern": 1,
+    "Browsed conifer": 1,
+    "Foreground at the forest edge": 4,
+    "Forest edge tree ferns": 5,
+    "Low fern": 37
+  },
+  "procedural_plants": 37603,
+  "unexpanded_vertices": 8507414,
+  "unexpanded_polygons": 9399699,
+  "scene_objects": 988,
+  "object_types": {
+    "CAMERA": 26,
+    "MESH": 928,
+    "EMPTY": 8,
+    "LIGHT": 19,
+    "ARMATURE": 7
+  },
+  "mesh_datablocks": 423,
+  "used_mesh_datablocks": 423,
+  "material_datablocks": 156,
+  "used_materials": 156,
+  "actions": 1051,
+  "animation_keys": 1794767,
+  "cameras": 26,
+  "cover_cameras": {
+    "A · The Giants": 680,
+    "B · The Watcher": 2095,
+    "C · A Lost World": 2219
+  },
+  "node_groups": 15,
+  "shape_keys": 144,
+  "images": [],
+  "linked_files": [],
+  "markers": [
+    {
+      "camera": "Sandstone",
+      "frame": 1
+    },
+    {
+      "camera": "The channel returns",
+      "frame": 145
+    },
+    {
+      "camera": "First light",
+      "frame": 289
+    },
+    {
+      "camera": "Tremor",
+      "frame": 433
+    },
+    {
+      "camera": "At the feet of giants",
+      "frame": 553
+    },
+    {
+      "camera": "Stripping foliage",
+      "frame": 1033
+    },
+    {
+      "camera": "Below the ford",
+      "frame": 1177
+    },
+    {
+      "camera": "On the plates",
+      "frame": 1321
+    },
+    {
+      "camera": "Browsing low",
+      "frame": 1365
+    },
+    {
+      "camera": "Refuge",
+      "frame": 1465
+    },
+    {
+      "camera": "The watcher",
+      "frame": 1609
+    },
+    {
+      "camera": "Behind the fronds",
+      "frame": 1713
+    },
+    {
+      "camera": "A change in the wind",
+      "frame": 1777
+    },
+    {
+      "camera": "First drops",
+      "frame": 1854
+    },
+    {
+      "camera": "Downpour",
+      "frame": 1921
+    },
+    {
+      "camera": "Under the canopy",
+      "frame": 2001
+    },
+    {
+      "camera": "After rain",
+      "frame": 2113
+    },
+    {
+      "camera": "The crossing",
+      "frame": 2281
+    },
+    {
+      "camera": "Reed margin",
+      "frame": 2473
+    },
+    {
+      "camera": "Nocturne",
+      "frame": 2536
+    },
+    {
+      "camera": "Burial",
+      "frame": 2641
+    },
+    {
+      "camera": "Once, this was their world.",
+      "frame": 2809
+    }
+  ],
+  "evaluated": [
+    {
+      "frame": 829,
+      "camera": "At the feet of giants",
+      "evaluated_mesh_items": 58775,
+      "base_items": 306,
+      "evaluated_polygons": 55353812,
+      "polygons_excluding_render_hidden_objects": 52246036,
+      "polygons_from_instances": 45867471,
+      "instances": 58469,
+      "instancers": {
+        "Alluvium • gravel and cobbles": 8004,
+        "Alluvium • grit": 2797,
+        "Channel litter": 3361,
+        "Bar margins • lag gravel": 6752,
+        "Canopy • near bank": 59,
+        "Canopy • gallery forest": 1002,
+        "Canopy • distance": 19277,
+        "Understorey • tree fern0": 22,
+        "Understorey • cycad1": 329,
+        "Understorey • fern2": 6503,
+        "Understorey • fern3": 6106,
+        "Understorey • rush4": 28,
+        "Shoreline • pinnae": 1979,
+        "Riffles • horsetail and fern clumps": 2250
+      },
+      "distinct_instanced_objects": 75
+    },
+    {
+      "frame": 1247,
+      "camera": "Below the ford",
+      "evaluated_mesh_items": 58811,
+      "base_items": 342,
+      "evaluated_polygons": 55510036,
+      "polygons_excluding_render_hidden_objects": 52402260,
+      "polygons_from_instances": 45867471,
+      "instances": 58469,
+      "instancers": {
+        "Alluvium • gravel and cobbles": 8004,
+        "Alluvium • grit": 2797,
+        "Channel litter": 3361,
+        "Bar margins • lag gravel": 6752,
+        "Canopy • near bank": 59,
+        "Canopy • gallery forest": 1002,
+        "Canopy • distance": 19277,
+        "Understorey • tree fern0": 22,
+        "Understorey • cycad1": 329,
+        "Understorey • fern2": 6503,
+        "Understorey • fern3": 6106,
+        "Understorey • rush4": 28,
+        "Shoreline • pinnae": 1979,
+        "Riffles • horsetail and fern clumps": 2250
+      },
+      "distinct_instanced_objects": 75
+    },
+    {
+      "frame": 2034,
+      "camera": "Under the canopy",
+      "evaluated_mesh_items": 58781,
+      "base_items": 312,
+      "evaluated_polygons": 55663606,
+      "polygons_excluding_render_hidden_objects": 52555830,
+      "polygons_from_instances": 45867471,
+      "instances": 58469,
+      "instancers": {
+        "Alluvium • gravel and cobbles": 8004,
+        "Alluvium • grit": 2797,
+        "Channel litter": 3361,
+        "Bar margins • lag gravel": 6752,
+        "Canopy • near bank": 59,
+        "Canopy • gallery forest": 1002,
+        "Canopy • distance": 19277,
+        "Understorey • tree fern0": 22,
+        "Understorey • cycad1": 329,
+        "Understorey • fern2": 6503,
+        "Understorey • fern3": 6106,
+        "Understorey • rush4": 28,
+        "Shoreline • pinnae": 1979,
+        "Riffles • horsetail and fern clumps": 2250
+      },
+      "distinct_instanced_objects": 75
+    },
+    {
+      "frame": 2374,
+      "camera": "The crossing",
+      "evaluated_mesh_items": 58781,
+      "base_items": 312,
+      "evaluated_polygons": 55368988,
+      "polygons_excluding_render_hidden_objects": 52261212,
+      "polygons_from_instances": 45867471,
+      "instances": 58469,
+      "instancers": {
+        "Alluvium • gravel and cobbles": 8004,
+        "Alluvium • grit": 2797,
+        "Channel litter": 3361,
+        "Bar margins • lag gravel": 6752,
+        "Canopy • near bank": 59,
+        "Canopy • gallery forest": 1002,
+        "Canopy • distance": 19277,
+        "Understorey • tree fern0": 22,
+        "Understorey • cycad1": 329,
+        "Understorey • fern2": 6503,
+        "Understorey • fern3": 6106,
+        "Understorey • rush4": 28,
+        "Shoreline • pinnae": 1979,
+        "Riffles • horsetail and fern clumps": 2250
+      },
+      "distinct_instanced_objects": 75
+    },
+    {
+      "frame": 2473,
+      "camera": "Reed margin",
+      "evaluated_mesh_items": 58775,
+      "base_items": 306,
+      "evaluated_polygons": 55353812,
+      "polygons_excluding_render_hidden_objects": 52246036,
+      "polygons_from_instances": 45867471,
+      "instances": 58469,
+      "instancers": {
+        "Alluvium • gravel and cobbles": 8004,
+        "Alluvium • grit": 2797,
+        "Channel litter": 3361,
+        "Bar margins • lag gravel": 6752,
+        "Canopy • near bank": 59,
+        "Canopy • gallery forest": 1002,
+        "Canopy • distance": 19277,
+        "Understorey • tree fern0": 22,
+        "Understorey • cycad1": 329,
+        "Understorey • fern2": 6503,
+        "Understorey • fern3": 6106,
+        "Understorey • rush4": 28,
+        "Shoreline • pinnae": 1979,
+        "Riffles • horsetail and fern clumps": 2250
+      },
+      "distinct_instanced_objects": 75
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  [
+    "From fossil measurements",
+    "USNM 10865     /     FEMUR 1.60 M     •     HUMERUS 1.01 M"
+  ],
+  [
+    "A Diplodocus skeleton",
+    "PROPORTIONS     /     INTERPRETED"
+  ],
+  [
+    "Beneath the skin",
+    "MUSCLE ENVELOPES     /     INTERPRETED"
+  ],
+  [
+    "The movement rig",
+    "116 ARTICULATED CONTROLS     /     OCHRE"
+  ],
+  [
+    "Planting each foot",
+    "2.18 M STRIDE     /     GROUND CONTACT"
+  ],
+  [
+    "Building the hide",
+    "PIGMENT, SCALES AND FOLDS"
+  ],
+  [
+    "Shaping a river valley",
+    "TERRAIN MODEL     /     HEIGHT EXAGGERATED"
+  ],
+  [
+    "Following seven animals",
+    "SIMULATED ROUTES     /     48× SPEED"
+  ],
+  [
+    "A step in wet soil",
+    "SURFACE DEFORMATION     /     WATER AND MUD"
+  ],
+  [
+    "The moving mesh",
+    "DIPLODOCUS     /     TRIANGLE EDGES"
+  ],
+  [
+    "The raw render",
+    "CYCLES     /     BEFORE TONE MAPPING"
+  ],
+  [
+    "The final image",
+    "AGX     /     LIGHT SPREAD AND COLOUR"
+  ]
+]

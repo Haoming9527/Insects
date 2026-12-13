@@ -1,0 +1,228 @@
+{
+  "method": "24 Hz master-armature action evaluation vs the locked ground datum at each foot control. Exclude speeds below 0.10 m/s, the outer 4.7% of a stride at each end of stance and the independent rest pose. Errors describe controls, not skin.",
+  "agents": {
+    "Ochre": {
+      "genus": "Diplodocus",
+      "body_axis_x_m": 24.485999999999997,
+      "size_factor": 1.0,
+      "hip_m": 2.91,
+      "stride_m": 2.18,
+      "duty": 0.69,
+      "max_speed_m_s": 0.8459999999999996,
+      "max_froude": 0.025071408304170976,
+      "peak_abs_tangential_acceleration_m_s2": 0.4170000000000007,
+      "advance_m": 50.05733867043648,
+      "footfalls": 91,
+      "key_step": 2,
+      "samples": 4414,
+      "horizontal": {
+        "median_mm": 0.003818,
+        "p95_mm": 0.114841,
+        "max_mm": 0.498787
+      },
+      "vertical": {
+        "median_mm": 0.000983,
+        "p95_mm": 0.661375,
+        "max_mm": 2.045333
+      },
+      "worst_horizontal_frame": 844
+    },
+    "Flint": {
+      "genus": "Diplodocus",
+      "body_axis_x_m": 22.282259999999997,
+      "size_factor": 0.91,
+      "hip_m": 2.6481000000000003,
+      "stride_m": 1.9838000000000002,
+      "duty": 0.69,
+      "max_speed_m_s": 0.8446305732484098,
+      "max_froude": 0.027461876297896017,
+      "peak_abs_tangential_acceleration_m_s2": 0.2649270593790929,
+      "advance_m": 43.34299999999995,
+      "footfalls": 88,
+      "key_step": 4,
+      "samples": 4114,
+      "horizontal": {
+        "median_mm": 0.110079,
+        "p95_mm": 0.392597,
+        "max_mm": 1.080291
+      },
+      "vertical": {
+        "median_mm": 0.618994,
+        "p95_mm": 2.317446,
+        "max_mm": 7.821381
+      },
+      "worst_horizontal_frame": 915
+    },
+    "Silt": {
+      "genus": "Diplodocus",
+      "body_axis_x_m": 16.40562,
+      "size_factor": 0.67,
+      "hip_m": 1.9497000000000002,
+      "stride_m": 1.4606000000000001,
+      "duty": 0.69,
+      "max_speed_m_s": 0.9082084209146584,
+      "max_froude": 0.04312551055688156,
+      "peak_abs_tangential_acceleration_m_s2": 0.4170000000000007,
+      "advance_m": 55.87655687827558,
+      "footfalls": 154,
+      "key_step": 5,
+      "samples": 5650,
+      "horizontal": {
+        "median_mm": 0.182372,
+        "p95_mm": 0.847894,
+        "max_mm": 20.517369
+      },
+      "vertical": {
+        "median_mm": 1.111776,
+        "p95_mm": 4.538611,
+        "max_mm": 12.265027
+      },
+      "worst_horizontal_frame": 1127
+    },
+    "Shale": {
+      "genus": "Diplodocus",
+      "body_axis_x_m": 25.343009999999996,
+      "size_factor": 1.035,
+      "hip_m": 3.01185,
+      "stride_m": 2.2563,
+      "duty": 0.69,
+      "max_speed_m_s": 0.8005769577639409,
+      "max_froude": 0.0216922112904644,
+      "peak_abs_tangential_acceleration_m_s2": 0.3570705287565783,
+      "advance_m": 57.05800561896096,
+      "footfalls": 101,
+      "key_step": 5,
+      "samples": 5261,
+      "horizontal": {
+        "median_mm": 0.152161,
+        "p95_mm": 0.539538,
+        "max_mm": 1.548803
+      },
+      "vertical": {
+        "median_mm": 0.903904,
+        "p95_mm": 3.297448,
+        "max_mm": 7.427437
+      },
+      "worst_horizontal_frame": 2603
+    },
+    "Cinder": {
+      "genus": "Stegosaurus",
+      "body_axis_x_m": 7.915,
+      "size_factor": 1.0,
+      "hip_m": 1.893,
+      "stride_m": 1.274,
+      "duty": 0.728,
+      "max_speed_m_s": 0.38940339702760096,
+      "max_froude": 0.008165444858364682,
+      "peak_abs_tangential_acceleration_m_s2": 0.11666609838861072,
+      "advance_m": 12.249999999999996,
+      "footfalls": 38,
+      "key_step": 3,
+      "samples": 2380,
+      "horizontal": {
+        "median_mm": 0.016184,
+        "p95_mm": 0.093548,
+        "max_mm": 0.285786
+      },
+      "vertical": {
+        "median_mm": 0.114053,
+        "p95_mm": 0.427812,
+        "max_mm": 1.188278
+      },
+      "worst_horizontal_frame": 1169
+    },
+    "Ember": {
+      "genus": "Allosaurus",
+      "body_axis_x_m": 8.579,
+      "size_factor": 1.0,
+      "hip_m": 2.082,
+      "stride_m": 1.54,
+      "duty": 0.665,
+      "max_speed_m_s": 0.7475032123380739,
+      "max_froude": 0.027357499133671342,
+      "peak_abs_tangential_acceleration_m_s2": 0.4170000000000007,
+      "advance_m": 9.493768303889802,
+      "footfalls": 13,
+      "key_step": 2,
+      "samples": 670,
+      "horizontal": {
+        "median_mm": 0.003932,
+        "p95_mm": 0.122411,
+        "max_mm": 0.353683
+      },
+      "vertical": {
+        "median_mm": 0.003576,
+        "p95_mm": 0.313517,
+        "max_mm": 0.79
+      },
+      "worst_horizontal_frame": 1704
+    },
+    "Delta": {
+      "genus": "Camarasaurus",
+      "body_axis_x_m": 14.801,
+      "size_factor": 1.0,
+      "hip_m": 2.806,
+      "stride_m": 1.953,
+      "duty": 0.717,
+      "max_speed_m_s": 0.3593785385704175,
+      "max_froude": 0.004691887632116742,
+      "peak_abs_tangential_acceleration_m_s2": 0.06199999992207017,
+      "advance_m": 8.895,
+      "footfalls": 19,
+      "key_step": 6,
+      "samples": 1776,
+      "horizontal": {
+        "median_mm": 0.045217,
+        "p95_mm": 0.141231,
+        "max_mm": 0.478809
+      },
+      "vertical": {
+        "median_mm": 0.290066,
+        "p95_mm": 0.880986,
+        "max_mm": 1.914442
+      },
+      "worst_horizontal_frame": 1270
+    }
+  },
+  "events": 504,
+  "ascent": {
+    "frames": 480,
+    "start_m": [
+      -20.037046432495117,
+      -1.1298582553863525,
+      0.6603286862373352
+    ],
+    "end_m": [
+      -9.205536842346191,
+      -46.40393829345703,
+      35.036624908447266
+    ],
+    "path_length_m": 73.22917150542474,
+    "peak_centre_speed_m_s": 15.444174014910622,
+    "near_target_distance_m": 0.10706072219506271,
+    "far_target_distance_m": 90.88126407669125,
+    "focal_length_range_mm": [
+      20.109002575271433,
+      75.0
+    ]
+  },
+  "full_cameras": {
+    "frames": 2880,
+    "start_m": [
+      -56.277000427246094,
+      -110.23100280761719,
+      1.746000051498413
+    ],
+    "end_m": [
+      -55.77796173095703,
+      -110.6895751953125,
+      2.444958448410034
+    ],
+    "focal_length_range_mm": [
+      20.083333333333343,
+      207.0
+    ]
+  },
+  "join_delta_m": 0.00021784550982831106,
+  "join_lens_delta_mm": 0.09166666666666856
+}
