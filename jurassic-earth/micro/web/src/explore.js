@@ -54,7 +54,7 @@ function skeleton(data){
       nodes[i].compose(p,q,s);
       if(parent>=0)nodes[i].premultiply(nodes[parent]);
     }
-    [0,16,28].forEach((k,i)=>scene.targets[i].setFromMatrixPosition(nodes[k]));
+    data.meta.targets.forEach((k,i)=>scene.targets[i].setFromMatrixPosition(nodes[k]));
     return nodes;
   };
 }

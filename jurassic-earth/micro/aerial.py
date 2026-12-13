@@ -1,9 +1,11 @@
 """Odonate and kalligrammatid. Local X is the head, local Y is the span."""
 from scene import *
+import grip
 def pt(x,y,z):return V((x,y,z))
 D=V((-112,154,83))
 B=V((102,6,102))
 other=V((-212,292,124))
+def pads(d):return (D,D) if d else (B,other,other)
 def profile(dragon):
     if dragon:
         keys=[(0,*D),(60.45,*D),(61.3,-97,151,90),(62.6,-29,148,101),(63.8,43,140,94),
@@ -27,15 +29,13 @@ def pose(t,dragon):
     f=flight(t,dragon)
     curve=paths[int(dragon)]
     p=V(curve(t))
-    rest=0 if dragon else (.0 if t<44 else -.03)
     d=V(curve(min(120,t+.24))-curve(max(t-.24,0)))
     heading=atan2(d.y,d.x)
-    if not dragon and (47<t<52 or 101<t<107) and heading<0:heading+=2*pi
     phase=2*pi*t*(3.97 if dragon else 1.83)
     p.z+=f*((1.25 if dragon else 3.7)*sin(phase+.2)+1.76*sin(4.33*t))
     bank=f*((.153 if dragon else .22)*sin(2.52*t)+.045*sin(phase))
     pitch=-f*(.18*max(-1,min(1,d.z/9))+.056*sin(phase+1))
-    return p,(bank,pitch,rest+math.remainder(heading-rest,2*pi)*f)
+    return grip.near_perch(t,dragon,p,(bank,pitch,heading*f),pads(dragon))
 def wing(d,w,s,col,root,material):
     m=Mesh();uv=[]
     span=([61,59] if d else [86,74])[w];origin=pt(2.23-5.3*w,s*(3.1 if d else 4.),2.77-.76*w)
@@ -67,9 +67,10 @@ def wing(d,w,s,col,root,material):
     lyr=o.data.uv_layers.new(name='Span and chord')
     a=np.empty(len(o.data.loops),'i');o.data.loops.foreach_get('vertex_index',a)
     lyr.data.foreach_set('uv',np.array(uv,'f')[a].ravel())
-    ts=T[(60*24 if d else 0):(79*24 if d else len(T))]
     def angles(t):
-        fly=flight(t,d);flap=2*pi*t*(3.97 if d else 1.83)+(.84 if d else .31)*w+.17*sin(5.2*t)
+        # The odonate starts beating while its feet still grip the perch.
+        fly=max(ramp(a-.19 if d else a+.23,a+.23 if d else a+.77,t)*ramp(b+.06,b-.55,t) for a,b in grip.TRIPS[d])
+        flap=2*pi*t*(3.97 if d else 1.83)+(.84 if d else .31)*w+.17*sin(5.2*t)
         if d:
             flex=.046*sin(2.16*t)+.022*cos(11*t+s)+.103*exp(-((t-58.6)*6)**2)
             x=flex+.064 if not w else flex-.011
@@ -114,28 +115,14 @@ def build(dragon):
             m.bulb(pt(mid,s*(4.28-.51*(j==3)),.01),pt(1.79,1.32,4.475),1 if j in (0,2) else 0,24,14,a,.78)
             m.tube([pt(mid+4.4*(u-.5),s*(5.63-.83*(2*u-1)**2),3.-6*u) for u in np.linspace(0,1,11)],.194,2,7)
             m.bulb(pt(mid+1.38,2.33*s,3.851),pt(2.47,2.77,1.46),0 if j%2 else 1,23,12,a)
-        for i in range(3):
-            # Coxa to trochanter, femur, tibia and flexed tarsus with two hooks.
-            h=pt(4.-4.31*i,2.11*s,-3.02)
-            k=h+pt(4.3-4.8*i,s*(4.51+i*1.33),-2.53+.77*i)
-            g=pt(8.7-8.3*i,s*(3.19+.61*i),-10.15)
-            end=pt(10.5-9.8*i,s*(1.58+i*.45),-10.4)
-            def seg(p,q,width):
-                m.tube([p.lerp(q,v) for v in np.linspace(0,1,7)],np.array([.7,.93,1,.9,.82,.7,.54])*width,0,10)
-            seg(h,k,1.02);seg(k,g,.497);seg(g,end,.264)
-            m.bulb(k,pt(.619,.632,.602),3,13,7)
-            for j in range(8):
-                u=(j+.1)/8;a=k.lerp(g,u)
-                m.tube([a,a+pt(.5,s*(.74 if j%2 else -.83),-.74)],[.078,.004],0,4)
-            for j in [-1,1]:
-                m.tube([end,end+pt(.37,.21*j,-.11),end+pt(.12,.19*j,-.58)],[.14,.11,.006],3,6)
     for i in range(1100 if d else 3150):
         t=rng.uniform(0,2*pi);v=rng.uniform(-1,1);a=(1-v*v)**.5
         b=pt(v*8.41,5.5*cos(t)*a,5.45*sin(t)*a)
         vec=b.normalized()*rng.uniform(.83,1.85)-X*rng.random()*.92
         if d:vec*=.83
         m.tube([b,b+vec*.72,b+vec-X*.21],[.031,.018,.004],rng.choice([0,2,3,4,6]),3)
-    child(m,'Pterothorax • legs and tarsal hooks',coat,root,col=col)
+    child(m,'Pterothorax',coat,root,col=col)
+    grip.build(d,poses,pads(d),coat,root,col)
     tail=new(root,label+' • abdominal pitch',(-6.73,0,.45),col)
     m=Mesh();length=6.95 if d else 3.35
     for j in range(10):

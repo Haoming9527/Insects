@@ -5,8 +5,8 @@ from aerial import B,D,other
 cuts=[
  (0,'Dew in the half light'),(4.8,'Feelers'),(8.6,'Through the moss'),(12,'The clearing'),
  (18,'Purchase'),(21.6,'Verdigris'),(26,'The ascent'),(30.5,'Four wings'),
- (35.6,'False eyes'),(38.5,'First flight'),(43.1,'Across the sun'),(49,'The pool'),(52.2,'On watch'),
- (56.3,'A mosaic of eyes'),(60.4,'Pursuit'),(66.8,'Skimming the water'),(72,'Banking'),
+ (35.6,'False eyes'),(38.125,'First flight'),(43.1,'Across the sun'),(49,'The pool'),(52.2,'On watch'),
+ (56.3,'A mosaic of eyes'),(59.875,'Pursuit'),(66.8,'Skimming the water'),(72,'Banking'),
  (77.6,'Cloudburst'),(82.2,'Shelter'),(87.7,'A break in the weather'),(92.5,'Light through silk'),
  (97,'Over the pool'),(103,'Afterglow'),(108.2,'Under the canopy'),(113.5,'Nightfall')]
 def interval(t):
@@ -41,17 +41,25 @@ def take(t):
         return lens((p+e).lerp(B+Z*4,u),66+146*h,-63+42*h,14+22*h,51+180*h,.022)
     if k==7:return lens(B-X*7,234,-27-29*h,52+29*h,241-12*h,.015)
     if k==8:return lens(B+V((-2,-55,6)),107,-45+h*38,69-11*h,72-9*h,.022)
-    if k==9:return lens(l+Z*4+Y*11,241,-78-33*h,12+7*h,251+37*h,.017,0,.024)
+    if k==9:
+        pull=ramp(39.56,42.66,t)
+        return lens(l+Z*(-5+9*pull)+Y*(11*pull),95+146*pull,-76-33*h,4+8*pull+7*h,61+190*pull+37*h,.012,-3.5*(1-pull),.024)
     if k==10:return lens(l+X*(7-27*h),247,-103+52*h,20-32*h,256-34*h,.014,-3,-.078*sin(f*pi))
     if k==11:return lens(D+V((3,-27,-37+32*h)),234,-61,3.4+15*h,259-78*h,.012,42-38*h)
     if k==12:return lens(D-X*19,195,-119+41*h,32-14*h,151-23*h,.022)
     if k==13:return lens(D+V((9.5,-2,1.37)),66,-62+29*h,17+10*h,47-13*h,.032,-3.7)
-    if k==14:return lens(d-X*13,213,-57-63*h,35+8*sin(pi*h),161+38*h,.018,2,.068*sin(3*h))
+    if k==14:
+        pull=ramp(61.18,63.95,t)
+        return lens(d-X*(1+12*pull)-Z*(5-5*pull),91+122*pull,-73-47*h,4+pull*(31+8*sin(pi*h)),57+104*pull+38*h,.013,-3+5*pull,.068*sin(3*h))
     if k==15:return lens(d-X*6,250,-119+83*h,4.6+6*h,238-h*16,.012,0,.06*cos(pi*h))
-    if k==16:return lens(d,202,16+62*h,61-26*h,224-45*h,.012)
+    if k==16:
+        close=ramp(74.4,76.7,t)
+        return lens(d-Z*(5*close),202-113*close,16+62*h,61-26*h-31*close,224-45*h-119*close,.012,-3*close)
     if k==17:return lens(D-X*5,162,-37-19*h,15+31*h,113+22*h,.019)
     if k==18:return lens(x+X*2,38,-39+31*h,21-14*h,28-9*h,.033,-1.27)
-    if k==19:return lens(l+X*9,168,-78+21*h,19-14*h,133+95*h,.02)
+    if k==19:
+        skim=ramp(87.75,89.21,t)*ramp(91.32,90.14,t)
+        return lens(l+X*9-Z*4*skim,168,-78+21*h,19-14*h-18*skim,133+95*h-65*skim,.016,-4*skim)
     if k==20:return lens(l,224,-104+45*h,37-34*h,211+13*h,.022)
     if k==21:return lens(l+Y*14,338,-81+37*h,18+19*h,312+132*h,.014)
     if k==22:return lens(D-X*8,205,-148+62*h,7+22*h,164+32*h,.014)

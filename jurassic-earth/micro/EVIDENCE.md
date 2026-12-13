@@ -13,6 +13,8 @@ The film keeps the date of roughly 150 million years ago. We moved from the Morr
 
 [Research on fossil kalligrammatids](https://pmc.ncbi.nlm.nih.gov/articles/PMC6141599/) informs the proboscis, eyespots and dense cross-veins. The evidence encompasses several deposits and species. The precise vein branches and coloured bands here are procedural. [Living beetles show multiple mechanisms of iridescence](https://pmc.ncbi.nlm.nih.gov/articles/PMC2586663/). Our shell shader varies hue with viewing angle as a visual approximation. The mouth plates and facet gradient of the dragonfly draw on living relatives.
 
+The leg sequence draws on [high-speed recordings of living lacewings](https://pubmed.ncbi.nlm.nih.gov/25359935/) and [flight photographs of dragonflies](https://british-dragonflies.org.uk/wp-content/uploads/2020/11/JBDS_Vol22no2.pdf#page=14). The lacewing pushes off with its middle and hind pairs. The dragonfly begins a wingbeat while gripping the twig, folds its legs underneath it and brings the rear pair to the perch first. These movements are interpretations for extinct animals. The timing is slowed for visibility.
+
 ## 3. Ecological inferences
 
 The fallen conifer, humid pocket, moss cushions, ferns and horsetail-like plants describe the margin of a temporary freshwater pool after rain. Preservation in marine sediment does not specify this particular plant assemblage or microclimate. The three individuals share a few metres of space for the film.

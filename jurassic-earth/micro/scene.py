@@ -84,7 +84,7 @@ def initialize():
     lamp.rotation_euler=(-lamp.location).to_track_quat('-Z','Y').to_euler()
     return s
 
-def export(s,camera,cuts,name='island'):
+def export(s,camera,cuts,subjects,name='island'):
     s.frame_set(1)
     objects=[]
     bymesh={}
@@ -144,7 +144,7 @@ def export(s,camera,cuts,name='island'):
       keys=sum(len(c.keyframe_points) for a in bpy.data.actions for c in a.fcurves),shots=len(cuts))
     print(report,flush=True)
     (ROOT/'output/Insects/notes/scene.json').write_text(json.dumps(report,indent=2))
-    pack(name,dict(cuts=cuts,table=table,anim=anim,stats=report),**data)
+    pack(name,dict(cuts=cuts,table=table,anim=anim,targets=[idx[o] for o in subjects],stats=report),**data)
 
 def save(s):
     s.frame_set(591)

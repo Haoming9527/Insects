@@ -10,7 +10,11 @@ export function pilot(canvas,camera,land,resetTime){
     [-62,28,137,-136,154,84,56.4,41],
     [258,-239,302,2,99,71,34,57],
     [-51,75,130,-121,154,86,79.1,42],
-    [-122,-98,234,-145,1300,586,12.6,49]
+    [-122,-98,234,-145,1300,586,12.6,49],
+    // Low side views before the claws release or re-grip the branch.
+    [123,-84,104,106,6,100,37.9,24],
+    [-87,63,86,-107,154,82,59.6,25],
+    [-96,245,88,-115,154,81,76.13,25]
   ];
   let focal=190,baseFov=36;
   let heading,tilt,yaw,pitch,eye,route=false,zoom=1,flying=0,muted=false;
@@ -83,7 +87,7 @@ export function pilot(canvas,camera,land,resetTime){
     if(k.startsWith('Arrow')||k==='Space')e.preventDefault();
     if(k==='KeyM'&&!e.repeat){muted=!muted;audio.muted=muted;}
     sound();
-    if(/^Digit[1-6]$/.test(k)&&!e.repeat)view(+k.at(-1)-1);
+    if(/^Digit[1-9]$/.test(k)&&!e.repeat)view(+k.at(-1)-1);
     if(k==='KeyR'||k==='Home')view(0);
     if(k==='Escape')route=false;
     keys.add(k);

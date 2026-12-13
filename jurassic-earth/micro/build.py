@@ -6,12 +6,10 @@ import traveller,aerial,shore,flier,unit,occlusion
 for name in ['output/Insects/notes','output/Insects/covers','blender/Insects','previews/insects']:
     (ROOT/name).mkdir(parents=True,exist_ok=True)
 s=initialize()
-traveller.build()
-aerial.build(False)
-aerial.build(True)
+subjects=[traveller.build(),aerial.build(False),aerial.build(True)]
 occlusion.bake(s)
 shore.build()
 flier.build()
 frames,cuts=unit.shoot(s)
-export(s,frames,cuts)
+export(s,frames,cuts,subjects)
 save(s)

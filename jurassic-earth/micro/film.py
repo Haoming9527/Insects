@@ -62,7 +62,7 @@ def generate():
                 enc.stdin.write(memoryview(rgb))
             for k in range(i*240,(i+1)*240):
                 t=time.monotonic()
-                fast=338<=k<=392 or 923<=k<=1176 or 1449<=k<=1860 or 2140<=k<=2470
+                fast=338<=k<=392 or 915<=k<=1176 or 1437<=k<=1860 or 2130<=k<=2470
                 fast=fast and k not in starts and k+1 not in starts
                 pic=film.frame(k-.103 if fast else k)
                 second=film.frame(k+.103) if fast else None
